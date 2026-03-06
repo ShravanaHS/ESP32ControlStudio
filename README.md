@@ -199,7 +199,7 @@ The biggest insight: for real-time control, **losing a packet is fine — but wa
 ---
 
 <div align="center">
-Built with ❤️ by <a href="https://github.com/ShravanaHS">ShravanaHS</a>
+For Detailed Documentation <a href="https://github.com/ShravanaHS/ESP32-UDP-Controller">Click Here</a>
 </div>
 
 
